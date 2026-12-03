@@ -1,0 +1,101 @@
+producto_id,nombre_producto,categoria,marca,costo_unitario,precio_unitario,proveedor_id
+PROD-001,Arroz Integral 1kg,Abarrotes,Valle Verde,24.0,35.0,PROV-014
+PROD-002,Frijol Negro 1kg,Abarrotes,Campo Dorado,28.0,42.0,PROV-006
+PROD-003,Aceite Vegetal 900ml,Abarrotes,Cristal,32.0,48.0,PROV-009
+PROD-004,Azúcar Morena 1kg,Abarrotes,Dulce Caña,22.0,34.0,PROV-015
+PROD-005,Café Molido 500g,Abarrotes,Aroma Sur,65.0,98.0,PROV-008
+PROD-006,Pasta Espagueti 200g,Abarrotes,Italiana,9.0,15.0,PROV-028
+PROD-007,Atún en Agua 140g,Abarrotes,Mar Azul,14.0,22.0,PROV-030
+PROD-008,Salsa de Tomate 350g,Abarrotes,La Huerta,12.0,19.0,PROV-003
+PROD-009,Cereal Avena 400g,Abarrotes,NutriVida,30.0,46.0,PROV-015
+PROD-010,Galletas Integrales 300g,Abarrotes,TrigoReal,21.0,33.0,PROV-026
+PROD-011,Miel de Abeja 350g,Abarrotes,FloraSilvestre,55.0,85.0,PROV-028
+PROD-012,Sal de Mar 1kg,Abarrotes,Costa Blanca,10.0,17.0,PROV-028
+PROD-013,Harina de Trigo 1kg,Abarrotes,Molino,18.0,28.0,PROV-018
+PROD-014,Mayonesa 390g,Abarrotes,Clásica,26.0,40.0,PROV-004
+PROD-015,Mermelada Fresa 270g,Abarrotes,Frutal,23.0,36.0,PROV-002
+PROD-016,Agua Natural 1.5L,Bebidas,Manantial,8.0,15.0,PROV-021
+PROD-017,Jugo de Naranja 1L,Bebidas,Cítricos,18.0,29.0,PROV-018
+PROD-018,Refresco Cola 2L,Bebidas,Fizz,22.0,35.0,PROV-027
+PROD-019,Té Verde 500ml,Bebidas,ZenTea,12.0,20.0,PROV-001
+PROD-020,Bebida Energética 355ml,Bebidas,Volt,20.0,34.0,PROV-003
+PROD-021,Leche Entera 1L,Bebidas,La Pradera,19.0,28.0,PROV-030
+PROD-022,Leche Deslactosada 1L,Bebidas,La Pradera,21.0,31.0,PROV-025
+PROD-023,Bebida de Almendra 1L,Bebidas,NaturaMilk,32.0,49.0,PROV-028
+PROD-024,Agua Mineral 600ml,Bebidas,Burbuja,9.0,16.0,PROV-008
+PROD-025,Jugo de Manzana 1L,Bebidas,Cítricos,18.0,29.0,PROV-006
+PROD-026,Café Frío Latte 250ml,Bebidas,Aroma Sur,17.0,28.0,PROV-014
+PROD-027,Néctar Durazno 1L,Bebidas,Frutal,17.0,27.0,PROV-016
+PROD-028,Isotónico Lima 600ml,Bebidas,SportMax,14.0,24.0,PROV-016
+PROD-029,Agua de Coco 500ml,Bebidas,Trópico,19.0,30.0,PROV-007
+PROD-030,Limonada Natural 1L,Bebidas,Cítricos,16.0,26.0,PROV-028
+PROD-031,Detergente Líquido 3L,Limpieza,BrilloMax,75.0,115.0,PROV-013
+PROD-032,Suavizante Telas 2L,Limpieza,SuaveNube,42.0,68.0,PROV-029
+PROD-033,Cloro Multiusos 2L,Limpieza,BlancoPuro,18.0,29.0,PROV-002
+PROD-034,Limpiador Pisos 1L,Limpieza,AromaHogar,16.0,27.0,PROV-006
+PROD-035,Jabón Trastes 750ml,Limpieza,EspumaClean,20.0,32.0,PROV-013
+PROD-036,Papel Higiénico 12 rollos,Limpieza,SuaveNube,68.0,105.0,PROV-001
+PROD-037,Servilletas 250 hojas,Limpieza,Practic,19.0,30.0,PROV-013
+PROD-038,Toallas de Cocina 3 rollos,Limpieza,AbsorbePlus,35.0,54.0,PROV-009
+PROD-039,Desinfectante Aerosol 400ml,Limpieza,BioGuard,48.0,75.0,PROV-030
+PROD-040,Esponja Fibra 3 pack,Limpieza,EspumaClean,14.0,23.0,PROV-026
+PROD-041,Bolsas Basura 25 pzas,Limpieza,Resiste,25.0,40.0,PROV-026
+PROD-042,Limpiavidrios 650ml,Limpieza,BrilloMax,22.0,35.0,PROV-015
+PROD-043,Insecticida Hogar 400ml,Limpieza,Shield,45.0,70.0,PROV-010
+PROD-044,Aromatizante Ambiental,Limpieza,AromaHogar,30.0,48.0,PROV-014
+PROD-045,Quitamanchas Ropa 1L,Limpieza,BrilloMax,38.0,59.0,PROV-023
+PROD-046,Shampoo Hidratante 700ml,Cuidado Personal,SedaPure,45.0,72.0,PROV-024
+PROD-047,Acondicionador 700ml,Cuidado Personal,SedaPure,45.0,72.0,PROV-026
+PROD-048,Jabón Corporal 3 pack,Cuidado Personal,DermaSoft,32.0,50.0,PROV-018
+PROD-049,Pasta Dental 150ml,Cuidado Personal,Sonrisa,24.0,39.0,PROV-022
+PROD-050,Cepillo Dental Suave,Cuidado Personal,Sonrisa,15.0,26.0,PROV-023
+PROD-051,Desodorante Roll-On,Cuidado Personal,FreshDay,26.0,42.0,PROV-016
+PROD-052,Crema Corporal 400ml,Cuidado Personal,DermaSoft,40.0,65.0,PROV-005
+PROD-053,Bloqueador Solar FPS50,Cuidado Personal,SolCare,95.0,149.0,PROV-007
+PROD-054,Enjuague Bucal 500ml,Cuidado Personal,Sonrisa,36.0,58.0,PROV-010
+PROD-055,Rastrillos Desechables 4pz,Cuidado Personal,FiloPro,38.0,60.0,PROV-007
+PROD-056,Crema Facial Hidratante,Cuidado Personal,DermaSoft,75.0,120.0,PROV-002
+PROD-057,Toallas Húmedas 80pz,Cuidado Personal,BabyCare,28.0,45.0,PROV-019
+PROD-058,Gel Antibacterial 250ml,Cuidado Personal,BioGuard,18.0,30.0,PROV-024
+PROD-059,Talco Corporal 200g,Cuidado Personal,FreshDay,22.0,36.0,PROV-018
+PROD-060,Bálsamo Labial,Cuidado Personal,SolCare,19.0,32.0,PROV-002
+PROD-061,Audífonos Inalámbricos,Electrónica,SoundTech,280.0,450.0,PROV-024
+PROD-062,Cable USB-C Carga Rápida,Electrónica,VoltTech,65.0,120.0,PROV-011
+PROD-063,Cargador Pared 20W,Electrónica,VoltTech,110.0,195.0,PROV-002
+PROD-064,Mouse Inalámbrico,Electrónica,ClickPro,130.0,220.0,PROV-002
+PROD-065,Teclado Compacto USB,Electrónica,ClickPro,180.0,310.0,PROV-019
+PROD-066,Memoria USB 64GB,Electrónica,DataStore,95.0,165.0,PROV-016
+PROD-067,Bocina Bluetooth Portátil,Electrónica,SoundTech,320.0,520.0,PROV-017
+PROD-068,Power Bank 10000mAh,Electrónica,VoltTech,240.0,399.0,PROV-030
+PROD-069,Foco Inteligente WiFi,Electrónica,SmartHome,115.0,199.0,PROV-028
+PROD-070,Multicontacto 6 Tomas,Electrónica,VoltTech,90.0,155.0,PROV-017
+PROD-071,Pilas Alcalinas AA 4pz,Electrónica,PowerCell,35.0,59.0,PROV-006
+PROD-072,Soporte Celular Auto,Electrónica,MobiGrip,60.0,110.0,PROV-002
+PROD-073,Lámpara Escritorio LED,Electrónica,SmartHome,160.0,275.0,PROV-017
+PROD-074,Sartén Antiadherente 24cm,Hogar,ChefPro,140.0,230.0,PROV-003
+PROD-075,Juego Vasos Vidrio 6pz,Hogar,CristalHogar,85.0,145.0,PROV-028
+PROD-076,Contenedores Herméticos 4pz,Hogar,KeepFresh,95.0,160.0,PROV-006
+PROD-077,Toalla Baño Algodón,Hogar,ConfortTextil,110.0,185.0,PROV-003
+PROD-078,Almohada Memory Foam,Hogar,DescansoReal,190.0,320.0,PROV-020
+PROD-079,Termo Acero Inox 500ml,Hogar,ThermoKeep,120.0,205.0,PROV-003
+PROD-080,Juego Cubiertos 16pz,Hogar,ChefPro,130.0,215.0,PROV-022
+PROD-081,Cesto Ropa Plegable,Hogar,OrdenHogar,80.0,140.0,PROV-028
+PROD-082,Tabla Picar Bambú,Hogar,ChefPro,70.0,120.0,PROV-008
+PROD-083,Cobija Ligera Matrimonial,Hogar,ConfortTextil,175.0,290.0,PROV-013
+PROD-084,Organizador Cajones 3pz,Hogar,OrdenHogar,55.0,95.0,PROV-004
+PROD-085,Taza Cerámica 350ml,Hogar,CristalHogar,35.0,65.0,PROV-029
+PROD-086,Cuaderno Profesional 100h,Papelería,EscribeBien,22.0,38.0,PROV-019
+PROD-087,Bolígrafos Tinta Negra 12pz,Papelería,TrazoFino,28.0,48.0,PROV-008
+PROD-088,Paquete Hojas Blancas 500h,Papelería,OfiPrint,68.0,110.0,PROV-019
+PROD-089,Marcadores Colores 10pz,Papelería,TrazoFino,42.0,70.0,PROV-020
+PROD-090,Carpeta Argollas 1 pulg,Papelería,OfiPrint,30.0,52.0,PROV-002
+PROD-091,Notas Adhesivas 400h,Papelería,MemoStick,24.0,42.0,PROV-020
+PROD-092,Tijeras Oficina Acero,Papelería,CorteExacto,20.0,36.0,PROV-003
+PROD-093,Pegamento en Barra 2pz,Papelería,Adhiere,18.0,32.0,PROV-014
+PROD-094,Calculadora Básica,Papelería,Numera,55.0,95.0,PROV-022
+PROD-095,Engrapadora Estándar,Papelería,OfiPrint,48.0,82.0,PROV-019
+PROD-096,Lápices Grafito HB 12pz,Papelería,TrazoFino,22.0,39.0,PROV-019
+PROD-097,Corrector Cinta 2pz,Papelería,EscribeBien,25.0,44.0,PROV-017
+PROD-098,Folder Tamaño Carta 25pz,Papelería,OfiPrint,35.0,60.0,PROV-011
+PROD-099,Resaltadores Fluorescentes 4pz,Papelería,TrazoFino,26.0,45.0,PROV-030
+PROD-100,Agenda Ejecutiva Anual,Papelería,EscribeBien,85.0,145.0,PROV-009

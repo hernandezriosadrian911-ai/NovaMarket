@@ -1,0 +1,301 @@
+cliente_id,nombre_cliente,ciudad,tipo_cliente,fecha_registro
+CLI-0001,Elena Flores Sánchez,Monterrey,Minorista,2025-10-22
+CLI-0002,Miguel Cruz Flores,León,Frecuente,2024-01-10
+CLI-0003,Paula Chávez Ortiz,Cancún,Minorista,2024-08-06
+CLI-0004,Gabriela Ramírez López,León,Frecuente,2024-09-07
+CLI-0005,José Torres González,Guadalajara,Mayorista,2024-11-05
+CLI-0006,Roberto Reyes García,Querétaro,Mayorista,2025-11-10
+CLI-0007,Luis López Ramírez,Ciudad de México,Minorista,2025-07-20
+CLI-0008,Sofía Ramírez Torres,Mérida,Corporativo,2024-07-27
+CLI-0009,Eduardo Ramírez Reyes,Guadalajara,Frecuente,2024-02-22
+CLI-0010,María Díaz Ramírez,Ciudad de México,Minorista,2024-05-13
+CLI-0011,Lucía Ramírez González,Querétaro,Mayorista,2025-03-13
+CLI-0012,Fernando García Hernández,Ciudad de México,Frecuente,2024-06-01
+CLI-0013,Fernando Rodríguez Rivera,Mérida,Minorista,2024-05-10
+CLI-0014,Carlos Torres Rivera,León,Corporativo,2024-02-10
+CLI-0015,Patricia Rivera Pérez,Querétaro,Corporativo,2024-12-28
+CLI-0016,Natalia Gutiérrez Díaz,Cancún,Corporativo,2024-08-30
+CLI-0017,Francisco González González,Toluca,Minorista,2024-12-06
+CLI-0018,Manuel Díaz Sánchez,Monterrey,Corporativo,2024-04-20
+CLI-0019,Camila Rodríguez Morales,Monterrey,Frecuente,2025-04-16
+CLI-0020,José Torres Sánchez,Monterrey,Corporativo,2025-02-12
+CLI-0021,Fernanda Ramírez Martínez,Tijuana,Minorista,2025-10-18
+CLI-0022,Gabriela Gómez Gutiérrez,Monterrey,Minorista,2024-09-24
+CLI-0023,Jorge Ortiz Ramírez,Ciudad de México,Mayorista,2024-12-19
+CLI-0024,Andrés Flores Díaz,Mérida,Mayorista,2025-01-29
+CLI-0025,Patricia Ortiz Pérez,Monterrey,Corporativo,2024-01-02
+CLI-0026,Gabriela Gutiérrez Pérez,Monterrey,Minorista,2025-11-11
+CLI-0027,Javier Flores Chávez,Monterrey,Frecuente,2024-11-03
+CLI-0028,Gabriela Torres Díaz,Monterrey,Corporativo,2025-07-21
+CLI-0029,Sofía Pérez Díaz,Querétaro,Minorista,2024-06-27
+CLI-0030,Roberto Ortiz Torres,Guadalajara,Frecuente,2024-11-07
+CLI-0031,Miguel Pérez Díaz,Puebla,Mayorista,2024-11-25
+CLI-0032,Paula Cruz Cruz,Querétaro,Mayorista,2024-06-22
+CLI-0033,Eduardo Martínez Torres,Guadalajara,Mayorista,2024-12-09
+CLI-0034,María Sánchez Torres,Monterrey,Minorista,2024-01-26
+CLI-0035,Carlos Sánchez Morales,Mérida,Corporativo,2025-04-11
+CLI-0036,Ricardo Ortiz Pérez,Querétaro,Minorista,2025-02-13
+CLI-0037,Diego López García,León,Frecuente,2024-04-19
+CLI-0038,Natalia Díaz Sánchez,Ciudad de México,Frecuente,2025-06-14
+CLI-0039,Paula Rodríguez Gutiérrez,Monterrey,Frecuente,2025-04-12
+CLI-0040,Sofía Cruz Reyes,Cancún,Mayorista,2025-03-29
+CLI-0041,Roberto Reyes Díaz,Puebla,Mayorista,2024-06-11
+CLI-0042,Andrés Morales Cruz,Monterrey,Minorista,2025-10-14
+CLI-0043,Valeria Reyes Morales,Mérida,Minorista,2024-03-20
+CLI-0044,Andrea Torres Sánchez,Monterrey,Minorista,2025-07-07
+CLI-0045,María López López,Monterrey,Corporativo,2024-08-07
+CLI-0046,María Díaz Díaz,Monterrey,Mayorista,2024-03-04
+CLI-0047,Elena Díaz Gómez,León,Mayorista,2024-01-21
+CLI-0048,Francisco Ortiz Gómez,Guadalajara,Frecuente,2024-11-01
+CLI-0049,Natalia Gómez Díaz,Guadalajara,Corporativo,2025-09-09
+CLI-0050,Patricia Sánchez Morales,Ciudad de México,Minorista,2024-01-30
+CLI-0051,Camila Flores Gómez,Querétaro,Frecuente,2024-05-10
+CLI-0052,Roberto Gutiérrez García,León,Mayorista,2025-11-09
+CLI-0053,Ana Martínez Díaz,Ciudad de México,Mayorista,2024-02-21
+CLI-0054,Valeria Gómez Flores,Ciudad de México,Minorista,2025-01-23
+CLI-0055,Valeria Díaz Ramírez,Puebla,Mayorista,2025-07-06
+CLI-0056,Carlos Rivera Sánchez,Mérida,Corporativo,2025-10-29
+CLI-0057,Carlos García Sánchez,Ciudad de México,Minorista,2024-06-05
+CLI-0058,Diego López Morales,Querétaro,Mayorista,2024-08-11
+CLI-0059,Paula Ramírez Rivera,Ciudad de México,Mayorista,2024-04-27
+CLI-0060,Natalia González Torres,Ciudad de México,Minorista,2024-11-15
+CLI-0061,Daniela Gómez Gómez,Tijuana,Minorista,2025-08-29
+CLI-0062,Andrea Sánchez Hernández,Querétaro,Minorista,2025-12-01
+CLI-0063,Roberto Hernández Ortiz,Puebla,Minorista,2025-03-14
+CLI-0064,Eduardo Rivera Martínez,Guadalajara,Minorista,2025-03-06
+CLI-0065,Isabel Morales Hernández,Guadalajara,Minorista,2025-04-15
+CLI-0066,Andrea López Díaz,Ciudad de México,Mayorista,2025-10-28
+CLI-0067,Valeria Chávez Gutiérrez,Querétaro,Mayorista,2025-08-29
+CLI-0068,Valeria Flores Sánchez,Puebla,Minorista,2025-04-06
+CLI-0069,Diego Cruz Ortiz,Mérida,Minorista,2024-01-30
+CLI-0070,Alejandro Flores González,Guadalajara,Minorista,2024-09-21
+CLI-0071,Fernanda Ramírez Chávez,Querétaro,Minorista,2024-01-11
+CLI-0072,Gabriela Pérez Martínez,Monterrey,Minorista,2025-07-22
+CLI-0073,Natalia Sánchez Morales,Mérida,Mayorista,2024-01-18
+CLI-0074,María Torres Sánchez,Guadalajara,Minorista,2025-11-10
+CLI-0075,Daniela Rivera Morales,Mérida,Minorista,2025-07-17
+CLI-0076,Fernanda Rivera Cruz,Monterrey,Minorista,2024-05-03
+CLI-0077,Andrés Pérez Flores,Ciudad de México,Mayorista,2024-07-08
+CLI-0078,Elena Pérez Morales,Monterrey,Mayorista,2025-06-21
+CLI-0079,Roberto Torres Hernández,Puebla,Minorista,2025-01-04
+CLI-0080,Jorge Torres García,Querétaro,Minorista,2024-02-16
+CLI-0081,Carlos Gutiérrez Torres,Querétaro,Minorista,2025-05-17
+CLI-0082,Luis García Ortiz,Monterrey,Mayorista,2024-12-14
+CLI-0083,Jorge Rodríguez Ramírez,Tijuana,Mayorista,2024-03-07
+CLI-0084,Camila Morales Martínez,Mérida,Corporativo,2024-06-04
+CLI-0085,Sofía Ortiz Torres,Ciudad de México,Minorista,2025-07-25
+CLI-0086,Natalia Díaz Chávez,Mérida,Mayorista,2025-06-19
+CLI-0087,Camila Cruz Cruz,Monterrey,Mayorista,2025-03-15
+CLI-0088,Miguel Ortiz Chávez,Ciudad de México,Frecuente,2024-04-11
+CLI-0089,Natalia Pérez Pérez,Monterrey,Minorista,2024-09-02
+CLI-0090,Jorge Gutiérrez Martínez,Ciudad de México,Minorista,2025-08-31
+CLI-0091,Alejandro Torres Rodríguez,Monterrey,Corporativo,2025-04-09
+CLI-0092,María Sánchez Ramírez,Puebla,Mayorista,2025-11-08
+CLI-0093,Manuel Pérez Díaz,Ciudad de México,Minorista,2024-06-01
+CLI-0094,Javier Ramírez López,Ciudad de México,Minorista,2024-11-10
+CLI-0095,Roberto Ortiz Torres,Guadalajara,Mayorista,2024-11-07
+CLI-0096,Andrea Gómez Ramírez,Guadalajara,Mayorista,2024-03-23
+CLI-0097,Roberto Rodríguez Díaz,Querétaro,Mayorista,2024-01-27
+CLI-0098,María Sánchez Ortiz,Mérida,Minorista,2025-11-19
+CLI-0099,Isabel Ramírez Ortiz,Ciudad de México,Corporativo,2025-04-26
+CLI-0100,Gabriela Cruz Ramírez,Ciudad de México,Mayorista,2025-10-12
+CLI-0101,Isabel Morales Martínez,Guadalajara,Minorista,2024-11-24
+CLI-0102,Eduardo Hernández González,Monterrey,Corporativo,2024-10-22
+CLI-0103,Eduardo Gómez Gutiérrez,Ciudad de México,Minorista,2024-09-15
+CLI-0104,Fernanda Hernández Gómez,Toluca,Frecuente,2024-01-02
+CLI-0105,Eduardo Gutiérrez Cruz,Guadalajara,Minorista,2025-01-05
+CLI-0106,Roberto Morales Cruz,Querétaro,Minorista,2025-07-16
+CLI-0107,Sofía Torres Cruz,Toluca,Mayorista,2024-01-30
+CLI-0108,Lucía Chávez Sánchez,Querétaro,Minorista,2024-01-15
+CLI-0109,Fernando Díaz Martínez,Monterrey,Frecuente,2024-04-26
+CLI-0110,Paula Hernández López,Guadalajara,Corporativo,2025-06-05
+CLI-0111,Andrea Ramírez Díaz,Puebla,Frecuente,2024-09-06
+CLI-0112,Paula Gutiérrez López,Guadalajara,Frecuente,2025-06-04
+CLI-0113,Andrés López Martínez,Monterrey,Corporativo,2025-02-28
+CLI-0114,Fernanda Reyes Ramírez,Puebla,Minorista,2024-11-01
+CLI-0115,Isabel Ortiz Ortiz,Cancún,Mayorista,2024-06-01
+CLI-0116,Paula Gutiérrez Morales,Monterrey,Mayorista,2025-07-10
+CLI-0117,Camila Cruz Flores,Toluca,Frecuente,2024-09-01
+CLI-0118,Daniela Gómez Sánchez,Toluca,Minorista,2024-11-21
+CLI-0119,Andrés Morales Gómez,Guadalajara,Corporativo,2025-10-29
+CLI-0120,Sofía Morales Rodríguez,Ciudad de México,Frecuente,2024-12-05
+CLI-0121,Francisco Hernández Cruz,Ciudad de México,Frecuente,2024-01-16
+CLI-0122,Andrés López Díaz,Toluca,Frecuente,2024-03-17
+CLI-0123,Alejandro Ramírez Flores,Mérida,Minorista,2024-03-23
+CLI-0124,Francisco Flores Gutiérrez,Guadalajara,Minorista,2025-05-14
+CLI-0125,Francisco Gutiérrez Rodríguez,Mérida,Minorista,2025-12-01
+CLI-0126,Javier Torres Sánchez,Querétaro,Minorista,2024-04-10
+CLI-0127,Natalia Hernández Cruz,Ciudad de México,Minorista,2024-01-30
+CLI-0128,Carlos Flores Rodríguez,Monterrey,Minorista,2024-05-29
+CLI-0129,Diego Reyes Díaz,Mérida,Corporativo,2024-06-23
+CLI-0130,Jorge Martínez Chávez,Toluca,Mayorista,2024-09-03
+CLI-0131,Alejandro Ortiz López,Monterrey,Mayorista,2025-04-15
+CLI-0132,Valeria García Cruz,León,Corporativo,2024-06-10
+CLI-0133,María Cruz Rivera,Cancún,Minorista,2025-03-10
+CLI-0134,Andrea Ramírez Cruz,Toluca,Minorista,2025-01-28
+CLI-0135,Francisco Morales Hernández,Monterrey,Mayorista,2025-08-11
+CLI-0136,Miguel Torres García,Cancún,Corporativo,2024-10-08
+CLI-0137,Ana Ortiz Rodríguez,León,Corporativo,2024-10-20
+CLI-0138,Natalia Sánchez Chávez,Puebla,Minorista,2024-07-13
+CLI-0139,Roberto Ramírez López,Mérida,Frecuente,2025-10-23
+CLI-0140,Carlos Torres Cruz,Ciudad de México,Minorista,2024-05-14
+CLI-0141,María Torres Flores,Querétaro,Minorista,2024-05-15
+CLI-0142,Manuel Gutiérrez Rivera,Guadalajara,Frecuente,2024-06-17
+CLI-0143,Valeria Morales Torres,Querétaro,Minorista,2024-04-27
+CLI-0144,Paula Martínez López,Querétaro,Minorista,2025-11-23
+CLI-0145,Andrés Gómez Gutiérrez,Monterrey,Corporativo,2024-01-15
+CLI-0146,Valeria Gutiérrez Hernández,Guadalajara,Corporativo,2025-11-19
+CLI-0147,Valeria Ortiz Gómez,Puebla,Frecuente,2024-04-20
+CLI-0148,Eduardo Sánchez Morales,Ciudad de México,Frecuente,2025-07-28
+CLI-0149,Fernanda Chávez Sánchez,Mérida,Mayorista,2025-04-20
+CLI-0150,Javier Torres Díaz,Ciudad de México,Minorista,2024-02-08
+CLI-0151,Miguel Morales Hernández,Ciudad de México,Frecuente,2024-05-18
+CLI-0152,Camila Cruz Rivera,Querétaro,Corporativo,2025-07-07
+CLI-0153,Ricardo Ortiz López,Toluca,Corporativo,2025-05-16
+CLI-0154,Roberto Díaz Ramírez,Ciudad de México,Minorista,2025-03-30
+CLI-0155,Paula Sánchez Rivera,Ciudad de México,Corporativo,2025-07-11
+CLI-0156,Patricia Rivera Rodríguez,Guadalajara,Minorista,2024-05-05
+CLI-0157,Francisco Cruz Martínez,Querétaro,Mayorista,2025-09-03
+CLI-0158,Ana Rodríguez Flores,Monterrey,Minorista,2025-08-01
+CLI-0159,Elena Martínez Gutiérrez,Ciudad de México,Minorista,2024-08-26
+CLI-0160,Fernanda López Chávez,Ciudad de México,Frecuente,2024-05-28
+CLI-0161,Sofía Gutiérrez Ramírez,Puebla,Minorista,2024-01-27
+CLI-0162,Sofía García Rivera,Puebla,Minorista,2024-11-27
+CLI-0163,Ana González Ramírez,Ciudad de México,Corporativo,2025-06-22
+CLI-0164,Luis Martínez Morales,Guadalajara,Minorista,2025-08-30
+CLI-0165,Luis Cruz Reyes,Monterrey,Mayorista,2025-11-05
+CLI-0166,Gabriela Torres Cruz,Mérida,Minorista,2025-05-05
+CLI-0167,Francisco Gómez Díaz,Querétaro,Mayorista,2025-03-30
+CLI-0168,María Martínez Flores,Mérida,Minorista,2024-10-08
+CLI-0169,Roberto Ortiz Gutiérrez,Querétaro,Minorista,2025-09-03
+CLI-0170,Gabriela Torres Cruz,Guadalajara,Minorista,2024-04-27
+CLI-0171,Francisco Gutiérrez Pérez,Guadalajara,Frecuente,2025-02-27
+CLI-0172,Fernanda Cruz Gómez,Guadalajara,Minorista,2025-03-13
+CLI-0173,Fernanda Ramírez Rivera,Tijuana,Corporativo,2025-04-30
+CLI-0174,María Martínez Martínez,Ciudad de México,Minorista,2025-01-16
+CLI-0175,Manuel López Gutiérrez,Ciudad de México,Frecuente,2025-07-29
+CLI-0176,Fernanda Hernández Díaz,Monterrey,Corporativo,2025-03-09
+CLI-0177,Francisco Rodríguez Torres,Mérida,Minorista,2025-08-14
+CLI-0178,Gabriela Pérez López,Mérida,Minorista,2024-04-20
+CLI-0179,José Gutiérrez Rivera,Ciudad de México,Minorista,2024-08-19
+CLI-0180,Manuel Díaz Gutiérrez,Cancún,Frecuente,2025-09-20
+CLI-0181,Eduardo Gutiérrez García,Mérida,Corporativo,2024-09-30
+CLI-0182,Ana González Ramírez,Querétaro,Minorista,2024-12-13
+CLI-0183,José García González,Toluca,Mayorista,2025-02-14
+CLI-0184,María López García,Ciudad de México,Mayorista,2025-01-20
+CLI-0185,Ricardo Cruz Flores,Ciudad de México,Minorista,2024-11-28
+CLI-0186,Natalia Ortiz Chávez,Ciudad de México,Minorista,2024-06-10
+CLI-0187,Natalia Chávez Rodríguez,Querétaro,Minorista,2025-11-08
+CLI-0188,Ricardo Morales Chávez,Guadalajara,Minorista,2025-06-08
+CLI-0189,Luis Rivera Díaz,Ciudad de México,Corporativo,2025-08-30
+CLI-0190,Alejandro Reyes Torres,Ciudad de México,Minorista,2025-09-05
+CLI-0191,Carlos García Pérez,Monterrey,Minorista,2024-05-20
+CLI-0192,Natalia Ramírez Torres,Monterrey,Minorista,2025-03-16
+CLI-0193,Jorge López Gómez,Guadalajara,Minorista,2025-07-26
+CLI-0194,Isabel Rivera Martínez,Guadalajara,Corporativo,2025-03-22
+CLI-0195,Ana Cruz Martínez,Toluca,Mayorista,2025-08-10
+CLI-0196,Camila Díaz Torres,Ciudad de México,Minorista,2024-11-28
+CLI-0197,Jorge Chávez Cruz,Puebla,Frecuente,2024-03-31
+CLI-0198,Ricardo Hernández Sánchez,Guadalajara,Minorista,2024-03-21
+CLI-0199,Camila Torres Flores,Monterrey,Corporativo,2024-03-19
+CLI-0200,Gabriela Hernández Reyes,Guadalajara,Frecuente,2024-12-23
+CLI-0201,José López Sánchez,Ciudad de México,Minorista,2024-06-26
+CLI-0202,Roberto López Martínez,Ciudad de México,Corporativo,2025-05-20
+CLI-0203,Paula Ortiz Ortiz,Guadalajara,Frecuente,2025-08-01
+CLI-0204,Lucía Chávez Flores,Toluca,Mayorista,2024-06-03
+CLI-0205,Paula Martínez Morales,Guadalajara,Minorista,2024-10-08
+CLI-0206,Daniela Rodríguez Rivera,Guadalajara,Minorista,2025-04-07
+CLI-0207,Carlos Rodríguez Rivera,Puebla,Minorista,2024-04-02
+CLI-0208,Roberto Chávez Reyes,Guadalajara,Mayorista,2024-02-12
+CLI-0209,Paula Ortiz Pérez,Monterrey,Mayorista,2024-06-03
+CLI-0210,Carlos Cruz Hernández,Puebla,Frecuente,2024-03-27
+CLI-0211,Gabriela González Rodríguez,Monterrey,Minorista,2025-03-25
+CLI-0212,Gabriela Reyes Chávez,Ciudad de México,Minorista,2024-10-16
+CLI-0213,Camila Díaz Flores,Querétaro,Minorista,2025-10-08
+CLI-0214,Lucía Flores Martínez,Monterrey,Mayorista,2025-01-30
+CLI-0215,Miguel Ramírez Chávez,Toluca,Minorista,2025-08-19
+CLI-0216,Eduardo López Rivera,Monterrey,Corporativo,2025-11-09
+CLI-0217,Camila López Chávez,Querétaro,Minorista,2025-07-26
+CLI-0218,Camila Flores López,Querétaro,Frecuente,2025-06-23
+CLI-0219,María Díaz Reyes,Monterrey,Minorista,2024-07-03
+CLI-0220,Elena Flores Morales,Ciudad de México,Frecuente,2024-06-07
+CLI-0221,María Torres Hernández,Guadalajara,Mayorista,2025-06-23
+CLI-0222,Carlos Flores Chávez,Ciudad de México,Minorista,2024-06-15
+CLI-0223,Jorge Chávez González,Querétaro,Minorista,2025-01-08
+CLI-0224,Eduardo Sánchez Cruz,Mérida,Corporativo,2025-04-04
+CLI-0225,Diego Gutiérrez Sánchez,Monterrey,Frecuente,2025-04-25
+CLI-0226,Patricia Pérez Rivera,Querétaro,Mayorista,2025-03-27
+CLI-0227,Paula Torres Gómez,Guadalajara,Minorista,2024-06-14
+CLI-0228,Isabel Pérez Chávez,Ciudad de México,Minorista,2025-10-18
+CLI-0229,Alejandro Rivera Gutiérrez,León,Corporativo,2025-06-12
+CLI-0230,Francisco Hernández Torres,Ciudad de México,Minorista,2025-04-05
+CLI-0231,Patricia Reyes López,Puebla,Minorista,2024-08-15
+CLI-0232,Isabel Cruz Rivera,León,Minorista,2025-02-09
+CLI-0233,Gabriela Rivera Sánchez,Guadalajara,Minorista,2024-08-17
+CLI-0234,Ana Flores Hernández,Puebla,Mayorista,2024-05-29
+CLI-0235,Sofía Rodríguez Torres,León,Mayorista,2024-05-22
+CLI-0236,Natalia Morales Cruz,Mérida,Frecuente,2024-01-20
+CLI-0237,Valeria Pérez López,Mérida,Corporativo,2025-06-24
+CLI-0238,Ricardo Hernández Torres,Monterrey,Minorista,2024-09-01
+CLI-0239,Ricardo Chávez Cruz,Ciudad de México,Frecuente,2025-05-26
+CLI-0240,Roberto Gutiérrez García,Mérida,Mayorista,2024-05-27
+CLI-0241,Miguel Díaz García,Mérida,Minorista,2025-03-02
+CLI-0242,Jorge Martínez Reyes,Cancún,Minorista,2025-06-22
+CLI-0243,Fernando Reyes Reyes,Mérida,Minorista,2025-04-26
+CLI-0244,Carlos Gómez Rivera,Monterrey,Minorista,2024-03-10
+CLI-0245,José Sánchez Hernández,Querétaro,Corporativo,2024-12-06
+CLI-0246,Sofía Rodríguez Rivera,Mérida,Frecuente,2024-06-28
+CLI-0247,Isabel Cruz Morales,Mérida,Frecuente,2024-03-05
+CLI-0248,Andrea Cruz Rodríguez,Monterrey,Minorista,2024-07-23
+CLI-0249,Patricia Rodríguez Flores,León,Mayorista,2025-07-10
+CLI-0250,Alejandro Ramírez Rodríguez,Querétaro,Minorista,2024-12-31
+CLI-0251,Francisco Rodríguez Flores,Monterrey,Corporativo,2025-03-23
+CLI-0252,Patricia Gómez Cruz,León,Minorista,2024-07-10
+CLI-0253,Alejandro Morales Rivera,León,Mayorista,2024-03-25
+CLI-0254,Andrés Díaz Martínez,Guadalajara,Frecuente,2024-07-03
+CLI-0255,Fernando Torres Flores,Ciudad de México,Minorista,2024-10-29
+CLI-0256,Miguel Cruz Chávez,Querétaro,Minorista,2025-03-30
+CLI-0257,José Cruz Rodríguez,Querétaro,Frecuente,2025-09-21
+CLI-0258,Ricardo Ramírez Rodríguez,Ciudad de México,Mayorista,2025-01-07
+CLI-0259,Gabriela González García,Ciudad de México,Mayorista,2025-03-24
+CLI-0260,Carlos López Martínez,Monterrey,Mayorista,2025-01-05
+CLI-0261,Camila Ortiz Rodríguez,Mérida,Corporativo,2025-01-14
+CLI-0262,José Cruz Martínez,Mérida,Mayorista,2025-02-11
+CLI-0263,Fernanda Ramírez Sánchez,Tijuana,Minorista,2024-07-09
+CLI-0264,Alejandro Reyes Gómez,León,Minorista,2024-09-23
+CLI-0265,Andrea Cruz Pérez,Cancún,Minorista,2025-05-17
+CLI-0266,Elena Hernández López,Toluca,Mayorista,2025-03-31
+CLI-0267,María Flores Rivera,Querétaro,Mayorista,2024-10-24
+CLI-0268,Patricia Torres González,Querétaro,Frecuente,2025-10-15
+CLI-0269,Jorge Rivera Reyes,Monterrey,Frecuente,2024-05-22
+CLI-0270,Diego Morales García,Monterrey,Mayorista,2025-04-23
+CLI-0271,Manuel Gutiérrez López,Mérida,Minorista,2024-11-12
+CLI-0272,Camila Morales Reyes,Guadalajara,Minorista,2025-08-11
+CLI-0273,María López Flores,Mérida,Minorista,2025-11-27
+CLI-0274,Gabriela Rivera López,Toluca,Corporativo,2025-10-17
+CLI-0275,Daniela González López,Guadalajara,Frecuente,2024-02-26
+CLI-0276,Isabel Hernández Reyes,Ciudad de México,Minorista,2024-11-26
+CLI-0277,Javier Sánchez Rivera,Tijuana,Mayorista,2024-10-17
+CLI-0278,Francisco Martínez Ramírez,Ciudad de México,Frecuente,2024-10-08
+CLI-0279,Sofía Torres Chávez,Guadalajara,Mayorista,2024-06-21
+CLI-0280,Daniela Ortiz López,Ciudad de México,Mayorista,2025-09-11
+CLI-0281,Fernanda Ortiz Rodríguez,Puebla,Minorista,2024-02-16
+CLI-0282,Lucía Ortiz Ramírez,Mérida,Corporativo,2025-03-02
+CLI-0283,Roberto García Morales,Toluca,Mayorista,2025-10-19
+CLI-0284,Miguel Morales Sánchez,Puebla,Corporativo,2024-10-31
+CLI-0285,Paula Martínez Rodríguez,Ciudad de México,Minorista,2025-04-20
+CLI-0286,Elena Flores Chávez,Ciudad de México,Frecuente,2024-11-22
+CLI-0287,Andrés Rivera Gómez,Ciudad de México,Minorista,2025-07-29
+CLI-0288,Luis Flores Sánchez,Guadalajara,Minorista,2024-09-10
+CLI-0289,Sofía Hernández Rodríguez,Monterrey,Minorista,2025-09-22
+CLI-0290,Ricardo Sánchez González,Puebla,Frecuente,2024-11-16
+CLI-0291,Elena González Morales,Cancún,Mayorista,2024-11-11
+CLI-0292,Alejandro García Martínez,Tijuana,Mayorista,2024-09-03
+CLI-0293,Elena Ortiz Rivera,Ciudad de México,Minorista,2025-09-03
+CLI-0294,Patricia Morales Torres,Guadalajara,Frecuente,2025-03-17
+CLI-0295,Sofía Ramírez Rivera,Querétaro,Minorista,2025-02-14
+CLI-0296,Carlos Ortiz Gutiérrez,Ciudad de México,Mayorista,2024-03-16
+CLI-0297,Camila Reyes Cruz,Querétaro,Minorista,2025-09-30
+CLI-0298,Eduardo Chávez Hernández,Ciudad de México,Minorista,2025-01-17
+CLI-0299,Manuel Flores Gutiérrez,León,Corporativo,2024-07-22
+CLI-0300,Roberto Reyes Gómez,Guadalajara,Minorista,2024-05-20

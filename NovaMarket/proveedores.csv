@@ -1,0 +1,31 @@
+proveedor_id,nombre_proveedor,rfc,ciudad,telefono,email,categoria_principal,dias_credito
+PROV-001,Distribuidora del Centro,DIS806657E3F,Monterrey,55-5012-4657,ventas@distribuidor.com.mx,Electrónica,15
+PROV-002,Comercializadora Azteca,COM954895G4H,Monterrey,55-1520-1488,ventas@comercializa.com.mx,Bebidas,30
+PROV-003,Alimentos del Valle,ALI932576A1B,Puebla,55-4257-9928,ventas@alimentosdel.com.mx,Papelería,30
+PROV-004,Bebidas y Licores MX,BEB954573E3F,Mérida,55-1106-3615,ventas@bebidasylico.com.mx,Papelería,45
+PROV-005,Electrónica Global,ELE840859C2D,Querétaro,55-6514-2674,ventas@electronicag.com.mx,Bebidas,60
+PROV-006,Hogar y Estilo SA,HOG894205E3F,Monterrey,55-5333-1711,ventas@hogaryestilo.com.mx,Textil,15
+PROV-007,Lácteos La Pradera,LÁC820757E3F,León,55-6925-4150,ventas@lacteoslapra.com.mx,Bebidas,15
+PROV-008,Abarrotes El Mayorista,ABA875962A1B,Puebla,55-4814-2654,ventas@abarroteselm.com.mx,Papelería,45
+PROV-009,Suministros Industriales Norte,SUM966741E3F,Mérida,55-3664-7065,ventas@suministrosi.com.mx,Cuidado Personal,30
+PROV-010,Importadora del Pacífico,IMP984078A1B,Querétaro,55-3803-9751,ventas@importadorad.com.mx,Hogar,30
+PROV-011,Textiles y Moda Sur,TEX899572E3F,Mérida,55-4598-6313,ventas@textilesymod.com.mx,Alimentos,30
+PROV-012,Cuidado Personal Plus,CUI882795G4H,Ciudad de México,55-5386-2084,ventas@cuidadoperso.com.mx,Hogar,45
+PROV-013,Tecnología Avanzada,TEC971920G4H,Puebla,55-7482-8517,ventas@tecnologiaav.com.mx,Electrónica,45
+PROV-014,Panificadora Nacional,PAN864752E3F,Guadalajara,55-8019-7543,ventas@panificadora.com.mx,Cuidado Personal,30
+PROV-015,Carnes y Embutidos Premium,CAR933670G4H,Guadalajara,55-2489-1771,ventas@carnesyembut.com.mx,Bebidas,30
+PROV-016,Frutas y Verduras Frescas,FRU978485G4H,Guadalajara,55-2040-7304,ventas@frutasyverdu.com.mx,Papelería,60
+PROV-017,Limpieza Total,LIM945125A1B,Querétaro,55-2876-9797,ventas@limpiezatota.com.mx,Limpieza,45
+PROV-018,Papelería y Oficina MX,PAP877040G4H,Monterrey,55-3591-8433,ventas@papeleriayof.com.mx,Alimentos,45
+PROV-019,Ferretería y Construcción,FER933186A1B,Guadalajara,55-5889-9317,ventas@ferreteriayc.com.mx,Hogar,30
+PROV-020,Juguetes y Entretenimiento,JUG842450A1B,Toluca,55-6310-9005,ventas@juguetesyent.com.mx,Alimentos,15
+PROV-021,Mascotas Felices,MAS880713C2D,Toluca,55-1949-4946,ventas@mascotasfeli.com.mx,Bebidas,15
+PROV-022,Farmacéutica del Bienestar,FAR818244C2D,Mérida,55-3103-8787,ventas@farmaceutica.com.mx,Electrónica,45
+PROV-023,Automotriz Refacciones,AUT855622C2D,León,55-6107-7537,ventas@automotrizre.com.mx,Cuidado Personal,60
+PROV-024,Deportes y Aventura,DEP831821C2D,Mérida,55-4681-2049,ventas@deportesyave.com.mx,Cuidado Personal,15
+PROV-025,Muebles Modernos,MUE954357C2D,Puebla,55-1117-2163,ventas@mueblesmoder.com.mx,Alimentos,30
+PROV-026,Calzado Confort,CAL808335E3F,Monterrey,55-2160-9423,ventas@calzadoconfo.com.mx,Hogar,45
+PROV-027,Cosmética Natural,COS856261C2D,Mérida,55-8744-4981,ventas@cosmeticanat.com.mx,Textil,60
+PROV-028,Granos y Semillas del Bajío,GRA824827A1B,Puebla,55-8062-6804,ventas@granosysemil.com.mx,Papelería,60
+PROV-029,Dulcería Tradicional,DUL991223A1B,Mérida,55-2612-1993,ventas@dulceriatrad.com.mx,Papelería,45
+PROV-030,Envases y Empaques,ENV865284C2D,Monterrey,55-4116-9786,ventas@envasesyempa.com.mx,Textil,30
